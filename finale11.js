@@ -1,0 +1,1 @@
+(()=>{const b=document.querySelector('#end'),p=document.querySelector('#post');b.onclick=()=>{p.hidden=false;b.setAttribute('aria-expanded','true');b.hidden=true;p.focus({preventScroll:true});p.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});};})();
